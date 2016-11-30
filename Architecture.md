@@ -14,16 +14,17 @@ The following diagram lays out the process topology of the project:
 
 The project consists of the following processes:
 
-Backend - 
-Mobile client - 
+###Backend 
+- Google's Firebase, manages noSQL database in the cloud, data is synced across all clients in realtime, and remains available when the app goes offline.
+
+###Mobile client 
+- An Android app as client, displaying information from the Firebase.
 
 ##Communication between processes
 
 The processes communicate using the following protocols:
 
-* 
-* 
-* 
+* Mobile client can reach Firebase with Firebase Android API from client side code.
 
 #Components
 
@@ -34,14 +35,14 @@ The following diagram presents the main components per process:
 ##The components' descriptions:
 
 * Mobile client:
- * View - 
+ * View - Activities, Fragments; xml files witch will present datas on the screen
  * ViewModel - 
- * Controller - 
+ * Controller - performs calls to Firebase to manage ViewModel and View.
 
 * Firebase:
- * Storage - 
- * Database -
- * Authentication -
+ * Storage - provides secure file uploads and downloads for your Firebase apps, regardless of network quality.
+ * Database - Firebase provides a realtime database and backend as a service. The service provides application developers an API that allows application data to be synchronized across clients and stored on Firebase's cloud.
+ * Authentication - is a service that can authenticate users using only client-side code.
 
 #Significant decisions
 1. Use Firebase for the backend  and database.
