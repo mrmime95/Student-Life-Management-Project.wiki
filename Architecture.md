@@ -44,5 +44,9 @@ The following diagram presents the main components per process:
  * Authentication -
 
 #Significant decisions
-1. Use git as version control system.
-2. Host code open-source on gitHub.
+1. Use Firebase for the backend  and database.
+2. Use git as version control system.
+3. Host code open-source on gitHub.
+4. Use material design for appearance/style.
+5. The minimal android version: 5.0
+6. Use android support v7 library
