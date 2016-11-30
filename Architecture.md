@@ -8,7 +8,7 @@ This document contains the overview of the architecture of the SensorSiesta proj
 
 The following diagram lays out the process topology of the project:
 
-![Process Architecture](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/pt.svg)
+![Process Architecture](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/pt.png)
 
 ##Processes
 
