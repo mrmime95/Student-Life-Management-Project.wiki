@@ -8,18 +8,22 @@ This document contains the overview of the architecture of the SensorSiesta proj
 
 The following diagram lays out the process topology of the project:
 
-#Processes
+##Processes
 
 ![Process Architecture](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/pt.png)
+
 The project consists of the following processes:
 
 Backend - 
 Mobile client - 
 
-#Communication between processes
+##Communication between processes
 
 The processes communicate using the following protocols:
 
+* 
+* 
+* 
 
 #Components
 
@@ -27,6 +31,16 @@ The following diagram presents the main components per process:
 
 ![Components](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/ac.png)
 
+##The components' descriptions:
+
+Mobile client:
+View - 
+ViewModel - 
+Controller - 
+Storage - 
+Database -
+Authentication -
+
 #Significant decisions
-1.Use git as version control system.
-2.Host code open-source on gitHub.
+1. Use git as version control system.
+2. Host code open-source on gitHub.
