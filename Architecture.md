@@ -33,13 +33,15 @@ The following diagram presents the main components per process:
 
 ##The components' descriptions:
 
-Mobile client:
-View - 
-ViewModel - 
-Controller - 
-Storage - 
-Database -
-Authentication -
+* Mobile client:
+ * View - 
+ * ViewModel - 
+ * Controller - 
+
+* Firebase:
+ * Storage - 
+ * Database -
+ * Authentication -
 
 #Significant decisions
 1. Use git as version control system.
