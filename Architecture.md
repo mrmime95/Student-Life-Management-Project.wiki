@@ -10,6 +10,7 @@ The following diagram lays out the process topology of the project:
 
 #Processes
 
+![Process Architecture](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/pt.png)
 The project consists of the following processes:
 
 Backend - 
@@ -23,6 +24,8 @@ The processes communicate using the following protocols:
 #Components
 
 The following diagram presents the main components per process:
+
+![Components](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/ac.png)
 
 #Significant decisions
 1.Use git as version control system.
