@@ -30,7 +30,7 @@ The processes communicate using the following protocols:
 
 The following diagram presents the main components per process:
 
-![Components](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/ac.png)
+![Components](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/architecture/ac_mvc.png)
 
 ##The components' descriptions:
 
