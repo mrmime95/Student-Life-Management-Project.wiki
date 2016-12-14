@@ -25,7 +25,7 @@ This document contains the overview of the design of the Student-Life-Management
 - with this we can make new, delete, list reminders of the telephone's database.
 - it has 3 story on our backlog.
 
-![Reminders](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/design/Scenario.png)
+![Reminders](https://github.com/mrmime95/Student-Life-Management-Project/blob/dev/other/design/ScenarioOK.png)
 
  
 
