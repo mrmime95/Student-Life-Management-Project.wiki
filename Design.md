@@ -1,3 +1,4 @@
+Welcome to the design page of the Student-Life-Management project.
 #Document scope
 This document contains the overview of the design of the Student-Life-Management-Project project. It is intended for developers and stakeholders seeking to understand the high-level structure of the project. It should provide sufficient information for an overview and for possible extensions.
 
